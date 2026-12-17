@@ -12,7 +12,7 @@
 - **Personalization & Mouse Ready:** 22 tri-tone themes, 10 matching C-wave app icons, custom wallpapers, and full fingertip-style mouse support.
 
 ## Verification & Privacy
-- **VirusTotal Scan (v8.0.2 — 0/64 clean):** [View Report](https://www.virustotal.com/gui/file/2ad3d2f8c0d2ccb86e78ba98d86b461b401a11779e24ab857404c5152187a4ae)
+- **VirusTotal Scan (v8.0.2 — 0/66 clean):** [View Report](https://www.virustotal.com/gui/file/2ad3d2f8c0d2ccb86e78ba98d86b461b401a11779e24ab857404c5152187a4ae)
 - **SHA-256:** `2ad3d2f8c0d2ccb86e78ba98d86b461b401a11779e24ab857404c5152187a4ae`
 - **Privacy:** Zero accounts, zero ads, zero analytics or tracking. Internet permission is used strictly for optional lyrics lookup, online radio streams, and in-app update checks.
 - *Note: Because this is an indie sideloaded APK, Android's Play Protect may show an "Unknown app" prompt on first install.*
