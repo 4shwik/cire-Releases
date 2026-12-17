@@ -19,3 +19,4 @@
 
 ## Bug Reports & Feedback
 Use **Settings → Report a Bug** inside the app or email **ciresupport@gmail.com** (please include your phone model and Android version).
+[https://img.shields.io/github/downloads/4shwik/cire-Releases/total?style=for-the-badge&color=00E5FF&label=Downloads]
