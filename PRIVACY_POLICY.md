@@ -54,7 +54,10 @@ No systematic cross-border transfers occur because app data stays on-device; opt
 ## 12. Changes, Severability & Language
 Updates will be posted at `https://github.com/4shwik/cire-Releases/blob/main/PRIVACY_POLICY.md` with a new date before any future cloud/monetization features launch. If any clause is held unenforceable, the rest remain in effect. English is the authoritative text.
 
-## 13. Contact & Grievance Officer
+## 13. Voice Control and Recording
+Microphone (RECORD_AUDIO): Used solely for the optional, user-toggleable "Hey C" voice assistant while the app is open; audio is processed through your device's speech recognition service to execute playback commands and is never recorded, stored, or transmitted to cire servers.
+
+## 14. Contact & Grievance Officer
 - **Developer / Grievance Contact:** 4shwik  
 - **Email:** ciresupport@gmail.com (target response: within 14 calendar days)  
 - **Official Page:** https://github.com/4shwik/cire-Releases
